@@ -24,7 +24,7 @@ helm install jenkins-exporter promhippie/jenkins-exporter
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | tboerger | <thomas@webhippie.de> | <https://github.com/tboerger> |
 

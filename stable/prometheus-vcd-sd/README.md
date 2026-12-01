@@ -24,7 +24,7 @@ helm install prometheus-vcd-sd promhippie/prometheus-vcd-sd
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | tboerger | <thomas@webhippie.de> | <https://github.com/tboerger> |
 

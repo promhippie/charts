@@ -24,7 +24,7 @@ helm install prometheus-hetzner-sd promhippie/prometheus-hetzner-sd
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | tboerger | <thomas@webhippie.de> | <https://github.com/tboerger> |
 
